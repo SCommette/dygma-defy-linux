@@ -348,16 +348,13 @@
       "label": "ESC"
     },
     {
-      "keyCode": 0,
-      "label": "KEY",
-      "extraLabel": "NO",
-      "verbose": "Disabled"
+      "keyCode": 40,
+      "label": "ENTER"
     },
     {
-      "keyCode": 0,
-      "label": "KEY",
-      "extraLabel": "NO",
-      "verbose": "Disabled"
+      "keyCode": 70,
+      "label": "PRINT SCRN",
+      "verbose": "Print Screen"
     },
     {
       "keyCode": 4140,
@@ -465,8 +462,8 @@
     2,
     2,
     0,
-    6,
-    6,
+    1,
+    7,
     7,
     1,
     4,
